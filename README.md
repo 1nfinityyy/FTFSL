@@ -11,6 +11,6 @@ python -m pip install --no-cache-dir -r requirements.txt
 Set `--data-root` to the directory containing the extracted CIFAR datasets.
 
 ```bash
-python -B -m cifar10.train --data-root ../data --dataset cifar10 --opt FTFSL --lr 5 --eps 25
-python -B -m cifar10.train --data-root ../data --dataset cifar100 --opt FTSL-Shampoo --lr 1 --eps 25
+python -B -m cifar10.train --data-root ../data --dataset cifar10 --opt FTFSL --lr 1 --eps 1
+python -B -m cifar10.train --data-root ../data --dataset cifar100 --opt FTSL-Shampoo --lr 1 --eps 1
 ```
